@@ -1,0 +1,99 @@
+{
+  "list": "r-sig-teaching",
+  "description": "",
+  "month": "2026-12",
+  "messages": [
+    {
+      "id": "msg-a93f8c97177a",
+      "message_id": "<CA+3jU8GY0J7ghdJUVv=qrhy4m-ETAJW4=jGmj-hSYC-OP82GCQ@mail.gmail.com>",
+      "from_name": "Albyn Jones",
+      "from_email_hash": "dc78d2e900a09afc75807d30193579a1afadb448817e73366d404f9911d8d828",
+      "date": "2026-12-11T08:24:32Z",
+      "subject": "[R-sig-teaching] Moderator needed",
+      "subject_clean": "Moderator needed",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Dear R folks,\n\nI was one of the creators of this list.  I retired almost 10 years ago,\nand have long since forgotten my moderator login password.  If\nR-sig-teaching is to continue, someone else needs to handle it!\n\nalbyn\n\n\t[[alternative HTML version deleted]]",
+      "body_snippet": "Dear R folks,\n\nI was one of the creators of this list.  I retired almost 10 years ago,\nand have long since forgotten my moderator login password.  If\nR-sig-teaching is to continue, someone else needs ",
+      "thread_id": "thread-a93f8c97177a",
+      "thread_depth": 0,
+      "month": "2026-12",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-teaching/2026q4/000888.html"
+    },
+    {
+      "id": "msg-465d2ba83ffc",
+      "message_id": "<49c9b782-b7a3-3697-a323-339315786db9@gmail.com>",
+      "from_name": "Jeff Laux",
+      "from_email_hash": "99d9cc6aa59169825cbb38f392641cc09c45119381b1e7c1a01245f518510b4c",
+      "date": "2026-12-11T13:05:15Z",
+      "subject": "[R-sig-teaching] Moderator needed",
+      "subject_clean": "Moderator needed",
+      "in_reply_to": "<CA+3jU8GY0J7ghdJUVv=qrhy4m-ETAJW4=jGmj-hSYC-OP82GCQ@mail.gmail.com>",
+      "references": [
+        "<CA+3jU8GY0J7ghdJUVv=qrhy4m-ETAJW4=jGmj-hSYC-OP82GCQ@mail.gmail.com>"
+      ],
+      "body_plain": "Thanks, Albyn.? I wonder if this SIG just needs to retire as well. It's \nvery, very quiet.? I'm not sure if I've ever seen an actual discussion \non using R to teach stats.? We get the rare post of someone trying to \nadvertise something, or someone asking for help with their code, both of \nwhich are off topic.? Best, Jeff\n\n\nOn 12/11/2026 3:24 AM, Albyn Jones wrote:\n> Dear R folks,\n>\n> I was one of the creators of this list.  I retired almost 10 years ago,\n> and have long since forgotten my moderator login password.  If\n> R-sig-teaching is to continue, someone else needs to handle it!\n>\n> albyn\n>\n> \t[[alternative HTML version deleted]]\n>\n> _______________________________________________\n> R-sig-teaching at r-project.org mailing list\n> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching",
+      "body_snippet": "Thanks, Albyn.? I wonder if this SIG just needs to retire as well. It's \nvery, very quiet.? I'm not sure if I've ever seen an actual discussion \non using R to teach stats.? We get the rare post of som",
+      "thread_id": "thread-a93f8c97177a",
+      "thread_depth": 1,
+      "month": "2026-12",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-teaching/2026q4/000889.html"
+    },
+    {
+      "id": "msg-70dfffd7c06d",
+      "message_id": "<CA+3jU8HmmAH-mjH+pWhtd0A8Zwu2nkwPPTueCrUuZBxGFLQZ5A@mail.gmail.com>",
+      "from_name": "Albyn Jones",
+      "from_email_hash": "dc78d2e900a09afc75807d30193579a1afadb448817e73366d404f9911d8d828",
+      "date": "2026-12-11T13:50:15Z",
+      "subject": "[R-sig-teaching] Moderator needed",
+      "subject_clean": "Moderator needed",
+      "in_reply_to": "<49c9b782-b7a3-3697-a323-339315786db9@gmail.com>",
+      "references": [
+        "<CA+3jU8GY0J7ghdJUVv=qrhy4m-ETAJW4=jGmj-hSYC-OP82GCQ@mail.gmail.com>",
+        "<49c9b782-b7a3-3697-a323-339315786db9@gmail.com>"
+      ],
+      "body_plain": "Jeff - Your observation agrees with my perception!\n\nalbyn\n\nOn Fri, Dec 11, 2026 at 5:05?AM Jeff Laux <jefflaux at gmail.com> wrote:\n\n> Thanks, Albyn.  I wonder if this SIG just needs to retire as well. It's\n> very, very quiet.  I'm not sure if I've ever seen an actual discussion\n> on using R to teach stats.  We get the rare post of someone trying to\n> advertise something, or someone asking for help with their code, both of\n> which are off topic.  Best, Jeff\n>\n>\n> On 12/11/2026 3:24 AM, Albyn Jones wrote:\n> > Dear R folks,\n> >\n> > I was one of the creators of this list.  I retired almost 10 years ago,\n> > and have long since forgotten my moderator login password.  If\n> > R-sig-teaching is to continue, someone else needs to handle it!\n> >\n> > albyn\n> >\n> >       [[alternative HTML version deleted]]\n> >\n> > _______________________________________________\n> > R-sig-teaching at r-project.org mailing list\n> > https://stat.ethz.ch/mailman/listinfo/r-sig-teaching\n>\n> _______________________________________________\n> R-sig-teaching at r-project.org mailing list\n> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching\n>\n\n\t[[alternative HTML version deleted]]",
+      "body_snippet": "Jeff - Your observation agrees with my perception!\n\nalbyn\n\nOn Fri, Dec 11, 2026 at 5:05?AM Jeff Laux <jefflaux at gmail.com> wrote:\n\n> Thanks, Albyn.  I wonder if this SIG just needs to retire as well",
+      "thread_id": "thread-a93f8c97177a",
+      "thread_depth": 2,
+      "month": "2026-12",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-teaching/2026q4/000890.html"
+    },
+    {
+      "id": "msg-3b5b2d04ffba",
+      "message_id": "<6812d28d-5603-44cb-afd6-32207100ca19@effectivedefense.org>",
+      "from_name": "Spencer Graves",
+      "from_email_hash": "a654d601622d1472eea2da905f2ede68f725d205b2520bf5a02c47121d8b4b91",
+      "date": "2026-12-11T14:45:05Z",
+      "subject": "[R-sig-teaching] Moderator needed",
+      "subject_clean": "Moderator needed",
+      "in_reply_to": "<CA+3jU8HmmAH-mjH+pWhtd0A8Zwu2nkwPPTueCrUuZBxGFLQZ5A@mail.gmail.com>",
+      "references": [
+        "<CA+3jU8GY0J7ghdJUVv=qrhy4m-ETAJW4=jGmj-hSYC-OP82GCQ@mail.gmail.com>",
+        "<49c9b782-b7a3-3697-a323-339315786db9@gmail.com>",
+        "<CA+3jU8HmmAH-mjH+pWhtd0A8Zwu2nkwPPTueCrUuZBxGFLQZ5A@mail.gmail.com>"
+      ],
+      "body_plain": "I concur.\n\n\nHow should this be done?\n\n\nMight it make sense for someone in the R Core team change \"https://stat.ethz.ch/mailman/listinfo/r-sig-teaching\" to prevent anyone new from subscribing while preserving the archives?\n\n\nSpencer\n\n\nOn 12/11/26 07:50, Albyn Jones wrote:\n> Jeff - Your observation agrees with my perception!\n> \n> albyn\n> \n> On Fri, Dec 11, 2026 at 5:05?AM Jeff Laux <jefflaux at gmail.com> wrote:\n> \n>> Thanks, Albyn.  I wonder if this SIG just needs to retire as well. It's\n>> very, very quiet.  I'm not sure if I've ever seen an actual discussion\n>> on using R to teach stats.  We get the rare post of someone trying to\n>> advertise something, or someone asking for help with their code, both of\n>> which are off topic.  Best, Jeff\n>>\n>>\n>> On 12/11/2026 3:24 AM, Albyn Jones wrote:\n>>> Dear R folks,\n>>>\n>>> I was one of the creators of this list.  I retired almost 10 years ago,\n>>> and have long since forgotten my moderator login password.  If\n>>> R-sig-teaching is to continue, someone else needs to handle it!\n>>>\n>>> albyn\n>>>\n>>>        [[alternative HTML version deleted]]\n>>>\n>>> _______________________________________________\n>>> R-sig-teaching at r-project.org mailing list\n>>> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching\n>>\n>> _______________________________________________\n>> R-sig-teaching at r-project.org mailing list\n>> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching\n>>\n> \n> \t[[alternative HTML version deleted]]\n> \n> _______________________________________________\n> R-sig-teaching at r-project.org mailing list\n> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching",
+      "body_snippet": "I concur.\n\n\nHow should this be done?\n\n\nMight it make sense for someone in the R Core team change \"https://stat.ethz.ch/mailman/listinfo/r-sig-teaching\" to prevent anyone new from subscribing while pre",
+      "thread_id": "thread-a93f8c97177a",
+      "thread_depth": 3,
+      "month": "2026-12",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-teaching/2026q4/000891.html"
+    }
+  ],
+  "threads": [
+    {
+      "id": "thread-a93f8c97177a",
+      "subject": "Moderator needed",
+      "message_count": 4,
+      "participants": [
+        "Albyn Jones",
+        "Jeff Laux",
+        "Spencer Graves"
+      ],
+      "started": "2026-12-11T08:24:32Z",
+      "last_reply": "2026-12-11T14:45:05Z",
+      "root_message_id": "msg-a93f8c97177a"
+    }
+  ]
+}

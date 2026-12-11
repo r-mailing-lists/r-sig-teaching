@@ -1,0 +1,156 @@
+From jone@ @end|ng |rom reed@edu  Fri Dec 11 09:24:32 2026
+From: jone@ @end|ng |rom reed@edu (Albyn Jones)
+Date: Fri, 11 Dec 2026 00:24:32 -0800
+Subject: [R-sig-teaching] Moderator needed
+Message-ID: <CA+3jU8GY0J7ghdJUVv=qrhy4m-ETAJW4=jGmj-hSYC-OP82GCQ@mail.gmail.com>
+
+Dear R folks,
+
+I was one of the creators of this list.  I retired almost 10 years ago,
+and have long since forgotten my moderator login password.  If
+R-sig-teaching is to continue, someone else needs to handle it!
+
+albyn
+
+	[[alternative HTML version deleted]]
+
+
+From je|||@ux @end|ng |rom gm@||@com  Fri Dec 11 14:05:15 2026
+From: je|||@ux @end|ng |rom gm@||@com (Jeff Laux)
+Date: Fri, 11 Dec 2026 08:05:15 -0500
+Subject: [R-sig-teaching] Moderator needed
+In-Reply-To: <CA+3jU8GY0J7ghdJUVv=qrhy4m-ETAJW4=jGmj-hSYC-OP82GCQ@mail.gmail.com>
+References: <CA+3jU8GY0J7ghdJUVv=qrhy4m-ETAJW4=jGmj-hSYC-OP82GCQ@mail.gmail.com>
+Message-ID: <49c9b782-b7a3-3697-a323-339315786db9@gmail.com>
+
+Thanks, Albyn.? I wonder if this SIG just needs to retire as well. It's 
+very, very quiet.? I'm not sure if I've ever seen an actual discussion 
+on using R to teach stats.? We get the rare post of someone trying to 
+advertise something, or someone asking for help with their code, both of 
+which are off topic.? Best, Jeff
+
+
+On 12/11/2026 3:24 AM, Albyn Jones wrote:
+> Dear R folks,
+>
+> I was one of the creators of this list.  I retired almost 10 years ago,
+> and have long since forgotten my moderator login password.  If
+> R-sig-teaching is to continue, someone else needs to handle it!
+>
+> albyn
+>
+> 	[[alternative HTML version deleted]]
+>
+> _______________________________________________
+> R-sig-teaching at r-project.org mailing list
+> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching
+
+
+From jone@ @end|ng |rom reed@edu  Fri Dec 11 14:50:15 2026
+From: jone@ @end|ng |rom reed@edu (Albyn Jones)
+Date: Fri, 11 Dec 2026 05:50:15 -0800
+Subject: [R-sig-teaching] Moderator needed
+In-Reply-To: <49c9b782-b7a3-3697-a323-339315786db9@gmail.com>
+References: <CA+3jU8GY0J7ghdJUVv=qrhy4m-ETAJW4=jGmj-hSYC-OP82GCQ@mail.gmail.com>
+ <49c9b782-b7a3-3697-a323-339315786db9@gmail.com>
+Message-ID: <CA+3jU8HmmAH-mjH+pWhtd0A8Zwu2nkwPPTueCrUuZBxGFLQZ5A@mail.gmail.com>
+
+Jeff - Your observation agrees with my perception!
+
+albyn
+
+On Fri, Dec 11, 2026 at 5:05?AM Jeff Laux <jefflaux at gmail.com> wrote:
+
+> Thanks, Albyn.  I wonder if this SIG just needs to retire as well. It's
+> very, very quiet.  I'm not sure if I've ever seen an actual discussion
+> on using R to teach stats.  We get the rare post of someone trying to
+> advertise something, or someone asking for help with their code, both of
+> which are off topic.  Best, Jeff
+>
+>
+> On 12/11/2026 3:24 AM, Albyn Jones wrote:
+> > Dear R folks,
+> >
+> > I was one of the creators of this list.  I retired almost 10 years ago,
+> > and have long since forgotten my moderator login password.  If
+> > R-sig-teaching is to continue, someone else needs to handle it!
+> >
+> > albyn
+> >
+> >       [[alternative HTML version deleted]]
+> >
+> > _______________________________________________
+> > R-sig-teaching at r-project.org mailing list
+> > https://stat.ethz.ch/mailman/listinfo/r-sig-teaching
+>
+> _______________________________________________
+> R-sig-teaching at r-project.org mailing list
+> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching
+>
+
+	[[alternative HTML version deleted]]
+
+
+From @pencer@gr@ve@ @end|ng |rom e||ect|vede|en@e@org  Fri Dec 11 15:45:05 2026
+From: @pencer@gr@ve@ @end|ng |rom e||ect|vede|en@e@org (Spencer Graves)
+Date: Fri, 11 Dec 2026 08:45:05 -0600
+Subject: [R-sig-teaching] Moderator needed
+In-Reply-To: <CA+3jU8HmmAH-mjH+pWhtd0A8Zwu2nkwPPTueCrUuZBxGFLQZ5A@mail.gmail.com>
+References: <CA+3jU8GY0J7ghdJUVv=qrhy4m-ETAJW4=jGmj-hSYC-OP82GCQ@mail.gmail.com>
+ <49c9b782-b7a3-3697-a323-339315786db9@gmail.com>
+ <CA+3jU8HmmAH-mjH+pWhtd0A8Zwu2nkwPPTueCrUuZBxGFLQZ5A@mail.gmail.com>
+Message-ID: <6812d28d-5603-44cb-afd6-32207100ca19@effectivedefense.org>
+
+I concur.
+
+
+How should this be done?
+
+
+Might it make sense for someone in the R Core team change "https://stat.ethz.ch/mailman/listinfo/r-sig-teaching" to prevent anyone new from subscribing while preserving the archives?
+
+
+Spencer
+
+
+On 12/11/26 07:50, Albyn Jones wrote:
+> Jeff - Your observation agrees with my perception!
+> 
+> albyn
+> 
+> On Fri, Dec 11, 2026 at 5:05?AM Jeff Laux <jefflaux at gmail.com> wrote:
+> 
+>> Thanks, Albyn.  I wonder if this SIG just needs to retire as well. It's
+>> very, very quiet.  I'm not sure if I've ever seen an actual discussion
+>> on using R to teach stats.  We get the rare post of someone trying to
+>> advertise something, or someone asking for help with their code, both of
+>> which are off topic.  Best, Jeff
+>>
+>>
+>> On 12/11/2026 3:24 AM, Albyn Jones wrote:
+>>> Dear R folks,
+>>>
+>>> I was one of the creators of this list.  I retired almost 10 years ago,
+>>> and have long since forgotten my moderator login password.  If
+>>> R-sig-teaching is to continue, someone else needs to handle it!
+>>>
+>>> albyn
+>>>
+>>>        [[alternative HTML version deleted]]
+>>>
+>>> _______________________________________________
+>>> R-sig-teaching at r-project.org mailing list
+>>> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching
+>>
+>> _______________________________________________
+>> R-sig-teaching at r-project.org mailing list
+>> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching
+>>
+> 
+> 	[[alternative HTML version deleted]]
+> 
+> _______________________________________________
+> R-sig-teaching at r-project.org mailing list
+> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching
+
+
