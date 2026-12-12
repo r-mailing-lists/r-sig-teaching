@@ -95,9 +95,9 @@
     "name": "Jeff Laux",
     "slug": "jeff-laux",
     "emailHash": "307dcd48ae31317d01f247414ef2e07966979c1fab21892d5d24bde12b0eb7e2",
-    "messageCount": 25,
+    "messageCount": 26,
     "firstDate": "2012-01-15T20:26:34Z",
-    "lastDate": "2026-12-11T13:05:15Z",
+    "lastDate": "2026-12-11T18:32:29Z",
     "yearlyActivity": {
       "2012": 9,
       "2013": 2,
@@ -107,7 +107,7 @@
       "2019": 1,
       "2021": 1,
       "2024": 1,
-      "2026": 1
+      "2026": 2
     }
   },
   {
@@ -235,9 +235,9 @@
     "name": "Martin Maechler",
     "slug": "martin-maechler",
     "emailHash": "08b80bef15e2ed5825d254f60485cdcaa758ceab7e5763da8b9597d47c08eaa5",
-    "messageCount": 14,
+    "messageCount": 15,
     "firstDate": "2006-10-27T14:03:04Z",
-    "lastDate": "2024-10-14T12:50:31Z",
+    "lastDate": "2026-12-11T21:43:57Z",
     "yearlyActivity": {
       "2006": 1,
       "2008": 1,
@@ -249,7 +249,25 @@
       "2017": 1,
       "2019": 1,
       "2021": 1,
-      "2024": 1
+      "2024": 1,
+      "2026": 1
+    }
+  },
+  {
+    "name": "Christopher W. Ryan",
+    "slug": "christopher-w-ryan",
+    "emailHash": "1713305274d2c1816a07f0aa50c9577759f9e9c6829b63a608da0a2c0dd2c647",
+    "messageCount": 14,
+    "firstDate": "2012-04-19T02:47:56Z",
+    "lastDate": "2026-12-11T22:15:18Z",
+    "yearlyActivity": {
+      "2012": 1,
+      "2013": 4,
+      "2015": 2,
+      "2016": 1,
+      "2018": 4,
+      "2020": 1,
+      "2026": 1
     }
   },
   {
@@ -266,22 +284,6 @@
       "2012": 1,
       "2013": 1,
       "2016": 2
-    }
-  },
-  {
-    "name": "Christopher W. Ryan",
-    "slug": "christopher-w-ryan",
-    "emailHash": "1713305274d2c1816a07f0aa50c9577759f9e9c6829b63a608da0a2c0dd2c647",
-    "messageCount": 13,
-    "firstDate": "2012-04-19T02:47:56Z",
-    "lastDate": "2020-01-04T18:57:32Z",
-    "yearlyActivity": {
-      "2012": 1,
-      "2013": 4,
-      "2015": 2,
-      "2016": 1,
-      "2018": 4,
-      "2020": 1
     }
   },
   {
@@ -627,6 +629,20 @@
     }
   },
   {
+    "name": "Timothy Bates",
+    "slug": "timothy-bates",
+    "emailHash": "5f353cd4de0ad752194a93a62e21cc0d22f9b348b7236ec52a6d54c7d1a62eba",
+    "messageCount": 5,
+    "firstDate": "2012-10-04T15:54:35Z",
+    "lastDate": "2026-12-12T01:04:41Z",
+    "yearlyActivity": {
+      "2012": 1,
+      "2015": 1,
+      "2018": 1,
+      "2026": 2
+    }
+  },
+  {
     "name": "Graham Smith",
     "slug": "graham-smith",
     "emailHash": "086edaa78b2bec8a4870402d56b76165354bb28568895ec1584ea45a77d7e89b",
@@ -700,20 +716,6 @@
       "2012": 2,
       "2013": 1,
       "2015": 1
-    }
-  },
-  {
-    "name": "Timothy Bates",
-    "slug": "timothy-bates",
-    "emailHash": "5f353cd4de0ad752194a93a62e21cc0d22f9b348b7236ec52a6d54c7d1a62eba",
-    "messageCount": 4,
-    "firstDate": "2012-10-04T15:54:35Z",
-    "lastDate": "2026-01-27T08:26:08Z",
-    "yearlyActivity": {
-      "2012": 1,
-      "2015": 1,
-      "2018": 1,
-      "2026": 1
     }
   },
   {
@@ -1023,6 +1025,17 @@
       "2006": 1,
       "2014": 1,
       "2016": 1
+    }
+  },
+  {
+    "name": "Albyn Jones",
+    "slug": "albyn-jones",
+    "emailHash": "dc78d2e900a09afc75807d30193579a1afadb448817e73366d404f9911d8d828",
+    "messageCount": 3,
+    "firstDate": "2026-12-11T08:24:32Z",
+    "lastDate": "2026-12-11T21:50:10Z",
+    "yearlyActivity": {
+      "2026": 3
     }
   },
   {
@@ -1395,17 +1408,6 @@
     "yearlyActivity": {
       "2008": 1,
       "2009": 1
-    }
-  },
-  {
-    "name": "Albyn Jones",
-    "slug": "albyn-jones",
-    "emailHash": "dc78d2e900a09afc75807d30193579a1afadb448817e73366d404f9911d8d828",
-    "messageCount": 2,
-    "firstDate": "2026-12-11T08:24:32Z",
-    "lastDate": "2026-12-11T13:50:15Z",
-    "yearlyActivity": {
-      "2026": 2
     }
   },
   {
@@ -2210,6 +2212,17 @@
     "lastDate": "2009-10-26T02:12:14Z",
     "yearlyActivity": {
       "2009": 1
+    }
+  },
+  {
+    "name": "Granaas, Michael",
+    "slug": "granaas-michael",
+    "emailHash": "8b1e848538e24e7b9590434129b90e4c6b8be9352b6e07fd35d5bd98c1407a36",
+    "messageCount": 1,
+    "firstDate": "2026-12-11T17:25:31Z",
+    "lastDate": "2026-12-11T17:25:31Z",
+    "yearlyActivity": {
+      "2026": 1
     }
   },
   {

@@ -154,3 +154,862 @@ On 12/11/26 07:50, Albyn Jones wrote:
 > https://stat.ethz.ch/mailman/listinfo/r-sig-teaching
 
 
+From m|ch@e|@gr@n@@@ @end|ng |rom u@d@edu  Fri Dec 11 18:25:31 2026
+From: m|ch@e|@gr@n@@@ @end|ng |rom u@d@edu (Granaas, Michael)
+Date: Fri, 11 Dec 2026 17:25:31 +0000
+Subject: [R-sig-teaching] Moderator needed
+In-Reply-To: <6812d28d-5603-44cb-afd6-32207100ca19@effectivedefense.org>
+References: <CA+3jU8GY0J7ghdJUVv=qrhy4m-ETAJW4=jGmj-hSYC-OP82GCQ@mail.gmail.com>
+ <49c9b782-b7a3-3697-a323-339315786db9@gmail.com>
+ <CA+3jU8HmmAH-mjH+pWhtd0A8Zwu2nkwPPTueCrUuZBxGFLQZ5A@mail.gmail.com>
+ <6812d28d-5603-44cb-afd6-32207100ca19@effectivedefense.org>
+Message-ID: <CO1PR08MB6451FD4DC21D07EDBE98086BE2532@CO1PR08MB6451.namprd08.prod.outlook.com>
+
+I was going to suggest that the remaining members simply all unsubscribe.  No subscribers, no issues with the list.
+
+Checking an old subscription prob email I see that it comes with unsubscribe instructions.
+
+Michael
+
+
+
+__________________________________________________________
+
+Michael Granaas, Director                   michael.granaas at usd.edu<mailto:mgranaas at usd.edu>
+
+Human Factors & Applied Cognition Graduate Training
+
+Department of Psychology
+
+University of South Dakota
+
+414 E. Clark St                                             Phone: 605 658-3700
+
+Vermillion, SD  57069                                 FAX: 605 658-3355
+
+SL: VRprofessor Resident
+
+____________________________________________________________
+
+My opinions frequently differ from those of my employer.  Nothing I say
+should be interpreted as speaking on behalf of USD or the South Dakota
+Board of Regents.   If you want their opinion, ask them.
+________________________________
+From: R-sig-teaching <r-sig-teaching-bounces at r-project.org> on behalf of Spencer Graves <spencer.graves at effectivedefense.org>
+Sent: Friday, December 11, 2026 8:45 AM
+To: Albyn Jones <jones at reed.edu>; Jeff Laux <jefflaux at gmail.com>
+Cc: r-sig-teaching at r-project.org <r-sig-teaching at r-project.org>
+Subject: Re: [R-sig-teaching] Moderator needed
+
+[You don't often get email from spencer.graves at effectivedefense.org. Learn why this is important at https://aka.ms/LearnAboutSenderIdentification ]
+
+I concur.
+
+
+How should this be done?
+
+
+Might it make sense for someone in the R Core team change "https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>" to prevent anyone new from subscribing while preserving the archives?
+
+
+Spencer
+
+
+On 12/11/26 07:50, Albyn Jones wrote:
+> Jeff - Your observation agrees with my perception!
+>
+> albyn
+>
+> On Fri, Dec 11, 2026 at 5:05?AM Jeff Laux <jefflaux at gmail.com> wrote:
+>
+>> Thanks, Albyn.  I wonder if this SIG just needs to retire as well. It's
+>> very, very quiet.  I'm not sure if I've ever seen an actual discussion
+>> on using R to teach stats.  We get the rare post of someone trying to
+>> advertise something, or someone asking for help with their code, both of
+>> which are off topic.  Best, Jeff
+>>
+>>
+>> On 12/11/2026 3:24 AM, Albyn Jones wrote:
+>>> Dear R folks,
+>>>
+>>> I was one of the creators of this list.  I retired almost 10 years ago,
+>>> and have long since forgotten my moderator login password.  If
+>>> R-sig-teaching is to continue, someone else needs to handle it!
+>>>
+>>> albyn
+>>>
+>>>        [[alternative HTML version deleted]]
+>>>
+>>> _______________________________________________
+>>> R-sig-teaching at r-project.org mailing list
+>>> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+>>
+>> _______________________________________________
+>> R-sig-teaching at r-project.org mailing list
+>> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+>>
+>
+>       [[alternative HTML version deleted]]
+>
+> _______________________________________________
+> R-sig-teaching at r-project.org mailing list
+> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+
+_______________________________________________
+R-sig-teaching at r-project.org mailing list
+https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+
+	[[alternative HTML version deleted]]
+
+
+From je|||@ux @end|ng |rom gm@||@com  Fri Dec 11 19:32:29 2026
+From: je|||@ux @end|ng |rom gm@||@com (Jeff Laux)
+Date: Fri, 11 Dec 2026 13:32:29 -0500
+Subject: [R-sig-teaching] Moderator needed
+In-Reply-To: <CO1PR08MB6451FD4DC21D07EDBE98086BE2532@CO1PR08MB6451.namprd08.prod.outlook.com>
+References: <CA+3jU8GY0J7ghdJUVv=qrhy4m-ETAJW4=jGmj-hSYC-OP82GCQ@mail.gmail.com>
+ <49c9b782-b7a3-3697-a323-339315786db9@gmail.com>
+ <CA+3jU8HmmAH-mjH+pWhtd0A8Zwu2nkwPPTueCrUuZBxGFLQZ5A@mail.gmail.com>
+ <6812d28d-5603-44cb-afd6-32207100ca19@effectivedefense.org>
+ <CO1PR08MB6451FD4DC21D07EDBE98086BE2532@CO1PR08MB6451.namprd08.prod.outlook.com>
+Message-ID: <0fe62f79-d0b3-4c55-8f76-96eef83445db@gmail.com>
+
+That might work if every current subscriber unsubscribes, but I would 
+suspect there will be some people who will not, for whatever reason.? Of 
+course, we could unsubscribe, and then it's not our problem anymore.? I 
+would suspect Spencer's suggestion might be worth trying.? My guess is 
+it would have more gravitas if Albyn makes the request, even if he's 
+lost his old password.
+
+On 12/11/2026 12:25 PM, Granaas, Michael wrote:
+> I was going to suggest that the remaining members simply all 
+> unsubscribe.? No subscribers, no issues with the list.
+>
+> Checking an old subscription prob email I see that it comes with 
+> unsubscribe instructions.
+>
+> Michael
+>
+>
+> __________________________________________________________
+>
+> Michael Granaas, Directormichael.granaas at usd.edu <mailto:mgranaas at usd.edu>
+>
+> Human Factors?& Applied Cognition Graduate Training
+>
+> Department of Psychology
+>
+> University of South Dakota
+>
+> 414 E. Clark St Phone: 605 658-3700
+>
+> Vermillion, SD? 57069???????????????????????????????? FAX: 605 658-3355
+>
+> SL: VRprofessor Resident
+>
+> ____________________________________________________________
+>
+> My opinions frequently differ from those of my employer. Nothing I say
+> should be interpreted as speaking on behalf of USD or the South Dakota
+> Board of Regents.?? If you want their opinion, ask them.
+> ------------------------------------------------------------------------
+> *From:* R-sig-teaching <r-sig-teaching-bounces at r-project.org> on 
+> behalf of Spencer Graves <spencer.graves at effectivedefense.org>
+> *Sent:* Friday, December 11, 2026 8:45 AM
+> *To:* Albyn Jones <jones at reed.edu>; Jeff Laux <jefflaux at gmail.com>
+> *Cc:* r-sig-teaching at r-project.org <r-sig-teaching at r-project.org>
+> *Subject:* Re: [R-sig-teaching] Moderator needed
+> [You don't often get email from spencer.graves at effectivedefense.org. 
+> Learn why this is important at 
+> https://aka.ms/LearnAboutSenderIdentification ]
+>
+> I concur.
+>
+>
+> How should this be done?
+>
+>
+> Might it make sense for someone in the R Core team change 
+> "https://stat.ethz.ch/mailman/listinfo/r-sig-teaching 
+> <https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>" to prevent 
+> anyone new from subscribing while preserving the archives?
+>
+>
+> Spencer
+>
+>
+> On 12/11/26 07:50, Albyn Jones wrote:
+> > Jeff - Your observation agrees with my perception!
+> >
+> > albyn
+> >
+> > On Fri, Dec 11, 2026 at 5:05?AM Jeff Laux <jefflaux at gmail.com> wrote:
+> >
+> >> Thanks, Albyn.? I wonder if this SIG just needs to retire as well. It's
+> >> very, very quiet.? I'm not sure if I've ever seen an actual discussion
+> >> on using R to teach stats.? We get the rare post of someone trying to
+> >> advertise something, or someone asking for help with their code, 
+> both of
+> >> which are off topic.? Best, Jeff
+> >>
+> >>
+> >> On 12/11/2026 3:24 AM, Albyn Jones wrote:
+> >>> Dear R folks,
+> >>>
+> >>> I was one of the creators of this list.? I retired almost 10 years 
+> ago,
+> >>> and have long since forgotten my moderator login password.? If
+> >>> R-sig-teaching is to continue, someone else needs to handle it!
+> >>>
+> >>> albyn
+> >>>
+> >>>??????? [[alternative HTML version deleted]]
+> >>>
+> >>> _______________________________________________
+> >>> R-sig-teaching at r-project.org mailing list
+> >>> 
+> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching 
+> <https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+> >>
+> >> _______________________________________________
+> >> R-sig-teaching at r-project.org mailing list
+> >> 
+> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching 
+> <https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+> >>
+> >
+> >?????? [[alternative HTML version deleted]]
+> >
+> > _______________________________________________
+> > R-sig-teaching at r-project.org mailing list
+> > 
+> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching 
+> <https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+>
+> _______________________________________________
+> R-sig-teaching at r-project.org mailing list
+> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching 
+> <https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+
+	[[alternative HTML version deleted]]
+
+
+From m@ech|er @end|ng |rom @t@t@m@th@ethz@ch  Fri Dec 11 22:43:57 2026
+From: m@ech|er @end|ng |rom @t@t@m@th@ethz@ch (Martin Maechler)
+Date: Fri, 11 Dec 2026 22:43:57 +0100
+Subject: [R-sig-teaching] Moderator needed
+In-Reply-To: <CO1PR08MB6451FD4DC21D07EDBE98086BE2532@CO1PR08MB6451.namprd08.prod.outlook.com>
+References: <CA+3jU8GY0J7ghdJUVv=qrhy4m-ETAJW4=jGmj-hSYC-OP82GCQ@mail.gmail.com>
+ <49c9b782-b7a3-3697-a323-339315786db9@gmail.com>
+ <CA+3jU8HmmAH-mjH+pWhtd0A8Zwu2nkwPPTueCrUuZBxGFLQZ5A@mail.gmail.com>
+ <6812d28d-5603-44cb-afd6-32207100ca19@effectivedefense.org>
+ <CO1PR08MB6451FD4DC21D07EDBE98086BE2532@CO1PR08MB6451.namprd08.prod.outlook.com>
+Message-ID: <27420.28317.804296.117272@v-lynne.math.ethz.ch>
+
+>>>>> Granaas, Michael via R-sig-teaching 
+>>>>>     on Fri, 11 Dec 2026 17:25:31 +0000 writes:
+
+    > I was going to suggest that the remaining members simply
+    > all unsubscribe.  No subscribers, no issues with the list.
+    > Checking an old subscription prob email I see that it
+    > comes with unsubscribe instructions.
+
+    > Michael
+
+I could -- before the mailman lists all move away from ETH --
+but of course remain @r-project.org --- in my function as "super maintainer"
+close the list entirely.  It will no longer appear among the
+lists,  but the archives would remain at their URL  --- which
+will also move (but old URL kept alive via "web address
+forwarding").
+
+Best,
+Martin
+
+
+
+    > __________________________________________________________
+
+    > Michael Granaas, Director
+    > michael.granaas at usd.edu<mailto:mgranaas at usd.edu>
+
+    > Human Factors & Applied Cognition Graduate Training
+
+    > Department of Psychology
+
+    > University of South Dakota
+
+    > 414 E. Clark St Phone: 605 658-3700
+
+    > Vermillion, SD 57069 FAX: 605 658-3355
+
+    > SL: VRprofessor Resident
+
+    > ____________________________________________________________
+
+    > My opinions frequently differ from those of my employer.
+    > Nothing I say should be interpreted as speaking on behalf
+    > of USD or the South Dakota Board of Regents.  If you want
+    > their opinion, ask them.  ________________________________
+    > From: R-sig-teaching
+    > <r-sig-teaching-bounces at r-project.org> on behalf of
+    > Spencer Graves <spencer.graves at effectivedefense.org> Sent:
+    > Friday, December 11, 2026 8:45 AM To: Albyn Jones
+    > <jones at reed.edu>; Jeff Laux <jefflaux at gmail.com> Cc:
+    > r-sig-teaching at r-project.org
+    > <r-sig-teaching at r-project.org> Subject: Re:
+    > [R-sig-teaching] Moderator needed
+
+    > [You don't often get email from
+    > spencer.graves at effectivedefense.org. Learn why this is
+    > important at https://aka.ms/LearnAboutSenderIdentification
+    > ]
+
+    > I concur.
+
+
+    > How should this be done?
+
+
+    > Might it make sense for someone in the R Core team change
+    > "https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>"
+    > to prevent anyone new from subscribing while preserving
+    > the archives?
+
+
+    > Spencer
+
+
+    > On 12/11/26 07:50, Albyn Jones wrote:
+    >> Jeff - Your observation agrees with my perception!
+    >> 
+    >> albyn
+    >> 
+    >> On Fri, Dec 11, 2026 at 5:05?AM Jeff Laux
+    >> <jefflaux at gmail.com> wrote:
+    >> 
+    >>> Thanks, Albyn.  I wonder if this SIG just needs to
+    >>> retire as well. It's very, very quiet.  I'm not sure if
+    >>> I've ever seen an actual discussion on using R to teach
+    >>> stats.  We get the rare post of someone trying to
+    >>> advertise something, or someone asking for help with
+    >>> their code, both of which are off topic.  Best, Jeff
+    >>> 
+    >>> 
+    >>> On 12/11/2026 3:24 AM, Albyn Jones wrote:
+    >>>> Dear R folks,
+    >>>> 
+    >>>> I was one of the creators of this list.  I retired
+    >>>> almost 10 years ago, and have long since forgotten my
+    >>>> moderator login password.  If R-sig-teaching is to
+    >>>> continue, someone else needs to handle it!
+    >>>> 
+    >>>> albyn
+    >>>> 
+    >>>> [[alternative HTML version deleted]]
+    >>>> 
+    >>>> _______________________________________________
+    >>>> R-sig-teaching at r-project.org mailing list
+    >>>> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+    >>> 
+    >>> _______________________________________________
+    >>> R-sig-teaching at r-project.org mailing list
+    >>> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+    >>> 
+    >> 
+    >> [[alternative HTML version deleted]]
+    >> 
+    >> _______________________________________________
+    >> R-sig-teaching at r-project.org mailing list
+    >> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+
+    > _______________________________________________
+    > R-sig-teaching at r-project.org mailing list
+    > https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+
+    > 	[[alternative HTML version deleted]]
+
+    > _______________________________________________
+    > R-sig-teaching at r-project.org mailing list
+    > https://stat.ethz.ch/mailman/listinfo/r-sig-teaching
+
+
+From jone@ @end|ng |rom reed@edu  Fri Dec 11 22:50:10 2026
+From: jone@ @end|ng |rom reed@edu (Albyn Jones)
+Date: Fri, 11 Dec 2026 13:50:10 -0800
+Subject: [R-sig-teaching] Moderator needed
+In-Reply-To: <27420.28317.804296.117272@v-lynne.math.ethz.ch>
+References: <CA+3jU8GY0J7ghdJUVv=qrhy4m-ETAJW4=jGmj-hSYC-OP82GCQ@mail.gmail.com>
+ <49c9b782-b7a3-3697-a323-339315786db9@gmail.com>
+ <CA+3jU8HmmAH-mjH+pWhtd0A8Zwu2nkwPPTueCrUuZBxGFLQZ5A@mail.gmail.com>
+ <6812d28d-5603-44cb-afd6-32207100ca19@effectivedefense.org>
+ <CO1PR08MB6451FD4DC21D07EDBE98086BE2532@CO1PR08MB6451.namprd08.prod.outlook.com>
+ <27420.28317.804296.117272@v-lynne.math.ethz.ch>
+Message-ID: <CA+3jU8ES3SDnWSYJDxi1CF8gUJFE0=wXmVgfEPqCP2LNHZzbYQ@mail.gmail.com>
+
+Thanks Martin,  that would be a fine outcome!
+
+albyn
+
+On Fri, Dec 11, 2026 at 1:44?PM Martin Maechler <maechler at stat.math.ethz.ch>
+wrote:
+
+> >>>>> Granaas, Michael via R-sig-teaching
+> >>>>>     on Fri, 11 Dec 2026 17:25:31 +0000 writes:
+>
+>     > I was going to suggest that the remaining members simply
+>     > all unsubscribe.  No subscribers, no issues with the list.
+>     > Checking an old subscription prob email I see that it
+>     > comes with unsubscribe instructions.
+>
+>     > Michael
+>
+> I could -- before the mailman lists all move away from ETH --
+> but of course remain @r-project.org --- in my function as "super
+> maintainer"
+> close the list entirely.  It will no longer appear among the
+> lists,  but the archives would remain at their URL  --- which
+> will also move (but old URL kept alive via "web address
+> forwarding").
+>
+> Best,
+> Martin
+>
+>
+>
+>     > __________________________________________________________
+>
+>     > Michael Granaas, Director
+>     > michael.granaas at usd.edu<mailto:mgranaas at usd.edu>
+>
+>     > Human Factors & Applied Cognition Graduate Training
+>
+>     > Department of Psychology
+>
+>     > University of South Dakota
+>
+>     > 414 E. Clark St Phone: 605 658-3700 <(605)%20658-3700>
+>
+>     > Vermillion, SD 57069 FAX: 605 658-3355 <(605)%20658-3355>
+>
+>     > SL: VRprofessor Resident
+>
+>     > ____________________________________________________________
+>
+>     > My opinions frequently differ from those of my employer.
+>     > Nothing I say should be interpreted as speaking on behalf
+>     > of USD or the South Dakota Board of Regents.  If you want
+>     > their opinion, ask them.  ________________________________
+>     > From: R-sig-teaching
+>     > <r-sig-teaching-bounces at r-project.org> on behalf of
+>     > Spencer Graves <spencer.graves at effectivedefense.org> Sent:
+>     > Friday, December 11, 2026 8:45 AM To: Albyn Jones
+>     > <jones at reed.edu>; Jeff Laux <jefflaux at gmail.com> Cc:
+>     > r-sig-teaching at r-project.org
+>     > <r-sig-teaching at r-project.org> Subject: Re:
+>     > [R-sig-teaching] Moderator needed
+>
+>     > [You don't often get email from
+>     > spencer.graves at effectivedefense.org. Learn why this is
+>     > important at https://aka.ms/LearnAboutSenderIdentification
+>     > ]
+>
+>     > I concur.
+>
+>
+>     > How should this be done?
+>
+>
+>     > Might it make sense for someone in the R Core team change
+>     > "https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<
+> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>"
+>     > to prevent anyone new from subscribing while preserving
+>     > the archives?
+>
+>
+>     > Spencer
+>
+>
+>     > On 12/11/26 07:50, Albyn Jones wrote:
+>     >> Jeff - Your observation agrees with my perception!
+>     >>
+>     >> albyn
+>     >>
+>     >> On Fri, Dec 11, 2026 at 5:05?AM Jeff Laux
+>     >> <jefflaux at gmail.com> wrote:
+>     >>
+>     >>> Thanks, Albyn.  I wonder if this SIG just needs to
+>     >>> retire as well. It's very, very quiet.  I'm not sure if
+>     >>> I've ever seen an actual discussion on using R to teach
+>     >>> stats.  We get the rare post of someone trying to
+>     >>> advertise something, or someone asking for help with
+>     >>> their code, both of which are off topic.  Best, Jeff
+>     >>>
+>     >>>
+>     >>> On 12/11/2026 3:24 AM, Albyn Jones wrote:
+>     >>>> Dear R folks,
+>     >>>>
+>     >>>> I was one of the creators of this list.  I retired
+>     >>>> almost 10 years ago, and have long since forgotten my
+>     >>>> moderator login password.  If R-sig-teaching is to
+>     >>>> continue, someone else needs to handle it!
+>     >>>>
+>     >>>> albyn
+>     >>>>
+>     >>>> [[alternative HTML version deleted]]
+>     >>>>
+>     >>>> _______________________________________________
+>     >>>> R-sig-teaching at r-project.org mailing list
+>     >>>> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<
+> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+>     >>>
+>     >>> _______________________________________________
+>     >>> R-sig-teaching at r-project.org mailing list
+>     >>> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<
+> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+>     >>>
+>     >>
+>     >> [[alternative HTML version deleted]]
+>     >>
+>     >> _______________________________________________
+>     >> R-sig-teaching at r-project.org mailing list
+>     >> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<
+> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+>
+>     > _______________________________________________
+>     > R-sig-teaching at r-project.org mailing list
+>     > https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<
+> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+>
+>     >   [[alternative HTML version deleted]]
+>
+>     > _______________________________________________
+>     > R-sig-teaching at r-project.org mailing list
+>     > https://stat.ethz.ch/mailman/listinfo/r-sig-teaching
+>
+
+	[[alternative HTML version deleted]]
+
+
+From cry@n @end|ng |rom b|ngh@mton@edu  Fri Dec 11 23:15:18 2026
+From: cry@n @end|ng |rom b|ngh@mton@edu (Christopher W. Ryan)
+Date: Fri, 11 Dec 2026 17:15:18 -0500
+Subject: [R-sig-teaching] [External Email] Re:  Moderator needed
+In-Reply-To: <27420.28317.804296.117272@v-lynne.math.ethz.ch>
+References: <CA+3jU8GY0J7ghdJUVv=qrhy4m-ETAJW4=jGmj-hSYC-OP82GCQ@mail.gmail.com>
+ <49c9b782-b7a3-3697-a323-339315786db9@gmail.com>
+ <CA+3jU8HmmAH-mjH+pWhtd0A8Zwu2nkwPPTueCrUuZBxGFLQZ5A@mail.gmail.com>
+ <6812d28d-5603-44cb-afd6-32207100ca19@effectivedefense.org>
+ <CO1PR08MB6451FD4DC21D07EDBE98086BE2532@CO1PR08MB6451.namprd08.prod.outlook.com>
+ <27420.28317.804296.117272@v-lynne.math.ethz.ch>
+Message-ID: <a12a900d-fd3a-fe87-c15e-9977f5244345@binghamton.edu>
+
+Martin--
+
+That sounds reasonable.
+
+You and I have previously corresponded about doing the same with
+R-SIG-EPI, which seems to be in very similar condition woth R-SIG-TEACHING
+
+--Chris Ryan
+
+Martin Maechler wrote:
+>>>>>> Granaas, Michael via R-sig-teaching 
+>>>>>>     on Fri, 11 Dec 2026 17:25:31 +0000 writes:
+> 
+>     > I was going to suggest that the remaining members simply
+>     > all unsubscribe.  No subscribers, no issues with the list.
+>     > Checking an old subscription prob email I see that it
+>     > comes with unsubscribe instructions.
+> 
+>     > Michael
+> 
+> I could -- before the mailman lists all move away from ETH --
+> but of course remain @r-project.org --- in my function as "super maintainer"
+> close the list entirely.  It will no longer appear among the
+> lists,  but the archives would remain at their URL  --- which
+> will also move (but old URL kept alive via "web address
+> forwarding").
+> 
+> Best,
+> Martin
+> 
+> 
+> 
+>     > __________________________________________________________
+> 
+>     > Michael Granaas, Director
+>     > michael.granaas at usd.edu<mailto:mgranaas at usd.edu>
+> 
+>     > Human Factors & Applied Cognition Graduate Training
+> 
+>     > Department of Psychology
+> 
+>     > University of South Dakota
+> 
+>     > 414 E. Clark St Phone: 605 658-3700
+> 
+>     > Vermillion, SD 57069 FAX: 605 658-3355
+> 
+>     > SL: VRprofessor Resident
+> 
+>     > ____________________________________________________________
+> 
+>     > My opinions frequently differ from those of my employer.
+>     > Nothing I say should be interpreted as speaking on behalf
+>     > of USD or the South Dakota Board of Regents.  If you want
+>     > their opinion, ask them.  ________________________________
+>     > From: R-sig-teaching
+>     > <r-sig-teaching-bounces at r-project.org> on behalf of
+>     > Spencer Graves <spencer.graves at effectivedefense.org> Sent:
+>     > Friday, December 11, 2026 8:45 AM To: Albyn Jones
+>     > <jones at reed.edu>; Jeff Laux <jefflaux at gmail.com> Cc:
+>     > r-sig-teaching at r-project.org
+>     > <r-sig-teaching at r-project.org> Subject: Re:
+>     > [R-sig-teaching] Moderator needed
+> 
+>     > [You don't often get email from
+>     > spencer.graves at effectivedefense.org. Learn why this is
+>     > important at https://aka.ms/LearnAboutSenderIdentification
+>     > ]
+> 
+>     > I concur.
+> 
+> 
+>     > How should this be done?
+> 
+> 
+>     > Might it make sense for someone in the R Core team change
+>     > "https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>"
+>     > to prevent anyone new from subscribing while preserving
+>     > the archives?
+> 
+> 
+>     > Spencer
+> 
+> 
+>     > On 12/11/26 07:50, Albyn Jones wrote:
+>     >> Jeff - Your observation agrees with my perception!
+>     >> 
+>     >> albyn
+>     >> 
+>     >> On Fri, Dec 11, 2026 at 5:05?AM Jeff Laux
+>     >> <jefflaux at gmail.com> wrote:
+>     >> 
+>     >>> Thanks, Albyn.  I wonder if this SIG just needs to
+>     >>> retire as well. It's very, very quiet.  I'm not sure if
+>     >>> I've ever seen an actual discussion on using R to teach
+>     >>> stats.  We get the rare post of someone trying to
+>     >>> advertise something, or someone asking for help with
+>     >>> their code, both of which are off topic.  Best, Jeff
+>     >>> 
+>     >>> 
+>     >>> On 12/11/2026 3:24 AM, Albyn Jones wrote:
+>     >>>> Dear R folks,
+>     >>>> 
+>     >>>> I was one of the creators of this list.  I retired
+>     >>>> almost 10 years ago, and have long since forgotten my
+>     >>>> moderator login password.  If R-sig-teaching is to
+>     >>>> continue, someone else needs to handle it!
+>     >>>> 
+>     >>>> albyn
+>     >>>> 
+>     >>>> [[alternative HTML version deleted]]
+>     >>>> 
+>     >>>> _______________________________________________
+>     >>>> R-sig-teaching at r-project.org mailing list
+>     >>>> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+>     >>> 
+>     >>> _______________________________________________
+>     >>> R-sig-teaching at r-project.org mailing list
+>     >>> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+>     >>> 
+>     >> 
+>     >> [[alternative HTML version deleted]]
+>     >> 
+>     >> _______________________________________________
+>     >> R-sig-teaching at r-project.org mailing list
+>     >> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+> 
+>     > _______________________________________________
+>     > R-sig-teaching at r-project.org mailing list
+>     > https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+> 
+>     > 	[[alternative HTML version deleted]]
+> 
+>     > _______________________________________________
+>     > R-sig-teaching at r-project.org mailing list
+>     > https://stat.ethz.ch/mailman/listinfo/r-sig-teaching
+> 
+> _______________________________________________
+> R-sig-teaching at r-project.org mailing list
+> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching
+>
+
+
+From t|mothy@c@b@te@ @end|ng |rom gm@||@com  Sat Dec 12 02:04:41 2026
+From: t|mothy@c@b@te@ @end|ng |rom gm@||@com (Timothy Bates)
+Date: Sat, 12 Dec 2026 14:04:41 +1300
+Subject: [R-sig-teaching] [External Email] Re:  Moderator needed
+In-Reply-To: <a12a900d-fd3a-fe87-c15e-9977f5244345@binghamton.edu>
+References: <CA+3jU8GY0J7ghdJUVv=qrhy4m-ETAJW4=jGmj-hSYC-OP82GCQ@mail.gmail.com>
+ <49c9b782-b7a3-3697-a323-339315786db9@gmail.com>
+ <CA+3jU8HmmAH-mjH+pWhtd0A8Zwu2nkwPPTueCrUuZBxGFLQZ5A@mail.gmail.com>
+ <6812d28d-5603-44cb-afd6-32207100ca19@effectivedefense.org>
+ <CO1PR08MB6451FD4DC21D07EDBE98086BE2532@CO1PR08MB6451.namprd08.prod.outlook.com>
+ <27420.28317.804296.117272@v-lynne.math.ethz.ch>
+ <a12a900d-fd3a-fe87-c15e-9977f5244345@binghamton.edu>
+Message-ID: <1774EB70-CB96-4416-ADBD-BAC94EDA69FB@gmail.com>
+
+As this is the most interesting discussion in several years, I concur with shutting them both.
+t
+
+> On Dec 12, 2026, at 11:15, Christopher W. Ryan via R-sig-teaching <r-sig-teaching at r-project.org> wrote:
+> 
+> Martin--
+> 
+> That sounds reasonable.
+> 
+> You and I have previously corresponded about doing the same with
+> R-SIG-EPI, which seems to be in very similar condition woth R-SIG-TEACHING
+> 
+> --Chris Ryan
+> 
+> Martin Maechler wrote:
+>>>>>>> Granaas, Michael via R-sig-teaching 
+>>>>>>>    on Fri, 11 Dec 2026 17:25:31 +0000 writes:
+>> 
+>>> I was going to suggest that the remaining members simply
+>>> all unsubscribe.  No subscribers, no issues with the list.
+>>> Checking an old subscription prob email I see that it
+>>> comes with unsubscribe instructions.
+>> 
+>>> Michael
+>> 
+>> I could -- before the mailman lists all move away from ETH --
+>> but of course remain @r-project.org --- in my function as "super maintainer"
+>> close the list entirely.  It will no longer appear among the
+>> lists,  but the archives would remain at their URL  --- which
+>> will also move (but old URL kept alive via "web address
+>> forwarding").
+>> 
+>> Best,
+>> Martin
+>> 
+>> 
+>> 
+>>> __________________________________________________________
+>> 
+>>> Michael Granaas, Director
+>>> michael.granaas at usd.edu<mailto:mgranaas at usd.edu>
+>> 
+>>> Human Factors & Applied Cognition Graduate Training
+>> 
+>>> Department of Psychology
+>> 
+>>> University of South Dakota
+>> 
+>>> 414 E. Clark St Phone: 605 658-3700
+>> 
+>>> Vermillion, SD 57069 FAX: 605 658-3355
+>> 
+>>> SL: VRprofessor Resident
+>> 
+>>> ____________________________________________________________
+>> 
+>>> My opinions frequently differ from those of my employer.
+>>> Nothing I say should be interpreted as speaking on behalf
+>>> of USD or the South Dakota Board of Regents.  If you want
+>>> their opinion, ask them.  ________________________________
+>>> From: R-sig-teaching
+>>> <r-sig-teaching-bounces at r-project.org> on behalf of
+>>> Spencer Graves <spencer.graves at effectivedefense.org> Sent:
+>>> Friday, December 11, 2026 8:45 AM To: Albyn Jones
+>>> <jones at reed.edu>; Jeff Laux <jefflaux at gmail.com> Cc:
+>>> r-sig-teaching at r-project.org
+>>> <r-sig-teaching at r-project.org> Subject: Re:
+>>> [R-sig-teaching] Moderator needed
+>> 
+>>> [You don't often get email from
+>>> spencer.graves at effectivedefense.org. Learn why this is
+>>> important at https://aka.ms/LearnAboutSenderIdentification
+>>> ]
+>> 
+>>> I concur.
+>> 
+>> 
+>>> How should this be done?
+>> 
+>> 
+>>> Might it make sense for someone in the R Core team change
+>>> "https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>"
+>>> to prevent anyone new from subscribing while preserving
+>>> the archives?
+>> 
+>> 
+>>> Spencer
+>> 
+>> 
+>>> On 12/11/26 07:50, Albyn Jones wrote:
+>>>> Jeff - Your observation agrees with my perception!
+>>>> 
+>>>> albyn
+>>>> 
+>>>> On Fri, Dec 11, 2026 at 5:05?AM Jeff Laux
+>>>> <jefflaux at gmail.com> wrote:
+>>>> 
+>>>>> Thanks, Albyn.  I wonder if this SIG just needs to
+>>>>> retire as well. It's very, very quiet.  I'm not sure if
+>>>>> I've ever seen an actual discussion on using R to teach
+>>>>> stats.  We get the rare post of someone trying to
+>>>>> advertise something, or someone asking for help with
+>>>>> their code, both of which are off topic.  Best, Jeff
+>>>>> 
+>>>>> 
+>>>>> On 12/11/2026 3:24 AM, Albyn Jones wrote:
+>>>>>> Dear R folks,
+>>>>>> 
+>>>>>> I was one of the creators of this list.  I retired
+>>>>>> almost 10 years ago, and have long since forgotten my
+>>>>>> moderator login password.  If R-sig-teaching is to
+>>>>>> continue, someone else needs to handle it!
+>>>>>> 
+>>>>>> albyn
+>>>>>> 
+>>>>>> [[alternative HTML version deleted]]
+>>>>>> 
+>>>>>> _______________________________________________
+>>>>>> R-sig-teaching at r-project.org mailing list
+>>>>>> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+>>>>> 
+>>>>> _______________________________________________
+>>>>> R-sig-teaching at r-project.org mailing list
+>>>>> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+>>>>> 
+>>>> 
+>>>> [[alternative HTML version deleted]]
+>>>> 
+>>>> _______________________________________________
+>>>> R-sig-teaching at r-project.org mailing list
+>>>> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+>> 
+>>> _______________________________________________
+>>> R-sig-teaching at r-project.org mailing list
+>>> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>
+>> 
+>>> [[alternative HTML version deleted]]
+>> 
+>>> _______________________________________________
+>>> R-sig-teaching at r-project.org mailing list
+>>> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching
+>> 
+>> _______________________________________________
+>> R-sig-teaching at r-project.org mailing list
+>> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching
+>> 
+> 
+> _______________________________________________
+> R-sig-teaching at r-project.org mailing list
+> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching
+
+
