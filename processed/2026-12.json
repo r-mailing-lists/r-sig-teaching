@@ -220,24 +220,50 @@
       "thread_depth": 7,
       "month": "2026-12",
       "source_url": "https://stat.ethz.ch/pipermail/r-sig-teaching/2026q4/000897.html"
+    },
+    {
+      "id": "msg-7aabebd5ebbb",
+      "message_id": "<SA1PR13MB5021C57D07EB96D1032875BBA3532@SA1PR13MB5021.namprd13.prod.outlook.com>",
+      "from_name": "Robin Donatello",
+      "from_email_hash": "6d0d84b2e46d9da8a8287ac628f6dbf481eb7824290884fa9b28e65910e6f3e4",
+      "date": "2026-12-12T17:18:00Z",
+      "subject": "[R-sig-teaching] [External Email] Re:  Moderator needed",
+      "subject_clean": "[External Email] Re:  Moderator needed",
+      "in_reply_to": "<a12a900d-fd3a-fe87-c15e-9977f5244345@binghamton.edu>",
+      "references": [
+        "<CA+3jU8GY0J7ghdJUVv=qrhy4m-ETAJW4=jGmj-hSYC-OP82GCQ@mail.gmail.com>",
+        "<49c9b782-b7a3-3697-a323-339315786db9@gmail.com>",
+        "<CA+3jU8HmmAH-mjH+pWhtd0A8Zwu2nkwPPTueCrUuZBxGFLQZ5A@mail.gmail.com>",
+        "<6812d28d-5603-44cb-afd6-32207100ca19@effectivedefense.org>",
+        "<CO1PR08MB6451FD4DC21D07EDBE98086BE2532@CO1PR08MB6451.namprd08.prod.outlook.com>",
+        "<27420.28317.804296.117272@v-lynne.math.ethz.ch>",
+        "<a12a900d-fd3a-fe87-c15e-9977f5244345@binghamton.edu>"
+      ],
+      "body_plain": "Any advice on how to unsubscribe when your email has changed twice? I think im still getting these emails through several redirects and/or aliases.\n\nI dont have access to my grad school email,\nMy first email out of school now has a new alias because of a name change. The list serv doesn't recognize any of them, nor does password reset requests go to any email I can find.\n\n\n\n-Robin\n________________________________\nFrom: R-sig-teaching <r-sig-teaching-bounces at r-project.org> on behalf of Christopher W. Ryan via R-sig-teaching <r-sig-teaching at r-project.org>\nSent: Friday, December 11, 2026 14:15\nTo: Martin Maechler <maechler at stat.math.ethz.ch>; Granaas, Michael <michael.granaas at usd.edu>\nCc: r-sig-teaching at r-project.org <r-sig-teaching at r-project.org>\nSubject: Re: [R-sig-teaching] [External Email] Re: Moderator needed\n\nMartin--\n\nThat sounds reasonable.\n\nYou and I have previously corresponded about doing the same with\nR-SIG-EPI, which seems to be in very similar condition woth R-SIG-TEACHING\n\n--Chris Ryan\n\nMartin Maechler wrote:\n>>>>>> Granaas, Michael via R-sig-teaching\n>>>>>>     on Fri, 11 Dec 2026 17:25:31 +0000 writes:\n>\n>     > I was going to suggest that the remaining members simply\n>     > all unsubscribe.  No subscribers, no issues with the list.\n>     > Checking an old subscription prob email I see that it\n>     > comes with unsubscribe instructions.\n>\n>     > Michael\n>\n> I could -- before the mailman lists all move away from ETH --\n> but of course remain @r-project.org --- in my function as \"super maintainer\"\n> close the list entirely.  It will no longer appear among the\n> lists,  but the archives would remain at their URL  --- which\n> will also move (but old URL kept alive via \"web address\n> forwarding\").\n>\n> Best,\n> Martin\n>\n>\n>\n>     > __________________________________________________________\n>\n>     > Michael Granaas, Director\n>     > michael.granaas at usd.edu<mailto:mgranaas at usd.edu>\n>\n>     > Human Factors & Applied Cognition Graduate Training\n>\n>     > Department of Psychology\n>\n>     > University of South Dakota\n>\n>     > 414 E. Clark St Phone: 605 658-3700\n>\n>     > Vermillion, SD 57069 FAX: 605 658-3355\n>\n>     > SL: VRprofessor Resident\n>\n>     > ____________________________________________________________\n>\n>     > My opinions frequently differ from those of my employer.\n>     > Nothing I say should be interpreted as speaking on behalf\n>     > of USD or the South Dakota Board of Regents.  If you want\n>     > their opinion, ask them.  ________________________________\n>     > From: R-sig-teaching\n>     > <r-sig-teaching-bounces at r-project.org> on behalf of\n>     > Spencer Graves <spencer.graves at effectivedefense.org> Sent:\n>     > Friday, December 11, 2026 8:45 AM To: Albyn Jones\n>     > <jones at reed.edu>; Jeff Laux <jefflaux at gmail.com> Cc:\n>     > r-sig-teaching at r-project.org\n>     > <r-sig-teaching at r-project.org> Subject: Re:\n>     > [R-sig-teaching] Moderator needed\n>\n>     > [You don't often get email from\n>     > spencer.graves at effectivedefense.org. Learn why this is\n>     > important at https://aka.ms/LearnAboutSenderIdentification\n>     > ]\n>\n>     > I concur.\n>\n>\n>     > How should this be done?\n>\n>\n>     > Might it make sense for someone in the R Core team change\n>     > \"https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>\"\n>     > to prevent anyone new from subscribing while preserving\n>     > the archives?\n>\n>\n>     > Spencer\n>\n>\n>     > On 12/11/26 07:50, Albyn Jones wrote:\n>     >> Jeff - Your observation agrees with my perception!\n>     >>\n>     >> albyn\n>     >>\n>     >> On Fri, Dec 11, 2026 at 5:05?AM Jeff Laux\n>     >> <jefflaux at gmail.com> wrote:\n>     >>\n>     >>> Thanks, Albyn.  I wonder if this SIG just needs to\n>     >>> retire as well. It's very, very quiet.  I'm not sure if\n>     >>> I've ever seen an actual discussion on using R to teach\n>     >>> stats.  We get the rare post of someone trying to\n>     >>> advertise something, or someone asking for help with\n>     >>> their code, both of which are off topic.  Best, Jeff\n>     >>>\n>     >>>\n>     >>> On 12/11/2026 3:24 AM, Albyn Jones wrote:\n>     >>>> Dear R folks,\n>     >>>>\n>     >>>> I was one of the creators of this list.  I retired\n>     >>>> almost 10 years ago, and have long since forgotten my\n>     >>>> moderator login password.  If R-sig-teaching is to\n>     >>>> continue, someone else needs to handle it!\n>     >>>>\n>     >>>> albyn\n>     >>>>\n>     >>>> [[alternative HTML version deleted]]\n>     >>>>\n>     >>>> _______________________________________________\n>     >>>> R-sig-teaching at r-project.org mailing list\n>     >>>> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>\n>     >>>\n>     >>> _______________________________________________\n>     >>> R-sig-teaching at r-project.org mailing list\n>     >>> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>\n>     >>>\n>     >>\n>     >> [[alternative HTML version deleted]]\n>     >>\n>     >> _______________________________________________\n>     >> R-sig-teaching at r-project.org mailing list\n>     >> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>\n>\n>     > _______________________________________________\n>     > R-sig-teaching at r-project.org mailing list\n>     > https://stat.ethz.ch/mailman/listinfo/r-sig-teaching<https://stat.ethz.ch/mailman/listinfo/r-sig-teaching>\n>\n>     >  [[alternative HTML version deleted]]\n>\n>     > _______________________________________________\n>     > R-sig-teaching at r-project.org mailing list\n>     > https://stat.ethz.ch/mailman/listinfo/r-sig-teaching\n>\n> _______________________________________________\n> R-sig-teaching at r-project.org mailing list\n> https://stat.ethz.ch/mailman/listinfo/r-sig-teaching\n>\n\n_______________________________________________\nR-sig-teaching at r-project.org mailing list\nhttps://stat.ethz.ch/mailman/listinfo/r-sig-teaching\n\n\t[[alternative HTML version deleted]]",
+      "body_snippet": "Any advice on how to unsubscribe when your email has changed twice? I think im still getting these emails through several redirects and/or aliases.\n\nI dont have access to my grad school email,\nMy firs",
+      "thread_id": "thread-a93f8c97177a",
+      "thread_depth": 7,
+      "month": "2026-12",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-teaching/2026q4/000898.html"
     }
   ],
   "threads": [
     {
       "id": "thread-a93f8c97177a",
       "subject": "Moderator needed",
-      "message_count": 10,
+      "message_count": 11,
       "participants": [
         "Albyn Jones",
         "Christopher W. Ryan",
         "Granaas, Michael",
         "Jeff Laux",
         "Martin Maechler",
+        "Robin Donatello",
         "Spencer Graves",
         "Timothy Bates"
       ],
       "started": "2026-12-11T08:24:32Z",
-      "last_reply": "2026-12-12T01:04:41Z",
+      "last_reply": "2026-12-12T17:18:00Z",
       "root_message_id": "msg-a93f8c97177a"
     }
   ]
